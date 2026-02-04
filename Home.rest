@@ -3,9 +3,12 @@ Made with Imgui and GCC
 Features and Functionality:
 
 Taskmanager tab- add process,pid, cpu ram,disk, and net - Done
+(main purpose)
 
-Taskmanager tab - add Loc column (show sys32 and win if from those folder), Use: identifier for fishy process looking legit.
+Taskmanager tab - add Loc column (show sys32 and win if from those folder), - Done
+(Use: identifier for fishy process looking legit.)
 
 system details tab - add cpu mother board ,ram and disk - Done
+(use: no need for dxdiag or this pc both in single window)
 
 system details tab - ram type - Done
